@@ -1,0 +1,24 @@
+output "vpc_id" {
+  description = "Lab VPC ID"
+  value       = aws_vpc.lab.id
+}
+
+output "private_subnet_id" {
+  description = "Private subnet ID (single AZ)"
+  value       = aws_subnet.private.id
+}
+
+output "instance_sg_id" {
+  description = "Security group to attach to the lab EC2 instance"
+  value       = aws_security_group.instance.id
+}
+
+output "interface_endpoint_ids" {
+  description = "Map of SSM-family interface endpoint IDs by service"
+  value       = { for k, v in aws_vpc_endpoint.ssm_interface : k => v.id }
+}
+
+output "s3_gateway_endpoint_id" {
+  description = "S3 gateway endpoint ID"
+  value       = aws_vpc_endpoint.s3_gateway.id
+}
