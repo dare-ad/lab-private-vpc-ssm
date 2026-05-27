@@ -22,3 +22,13 @@ output "s3_gateway_endpoint_id" {
   description = "S3 gateway endpoint ID"
   value       = aws_vpc_endpoint.s3_gateway.id
 }
+
+output "instance_id" {
+  description = "Private EC2 instance ID — use this for Session Manager startup"
+  value       = aws_instance.private.id
+}
+
+output "instance_private_ip" {
+  description = "Private IP of the lab instance (will be in 10.50.0.0/26)"
+  value       = aws_instance.private.private_ip
+}
