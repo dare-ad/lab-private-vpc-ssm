@@ -1,0 +1,9 @@
+----------------------------------------------------------------------------
+|                           DescribeVpcEndpoints                           |
++--------------------------------------+------------+------------+---------+
+|  com.amazonaws.us-east-1.s3          |  Gateway   |  available |  False  |
+|  com.amazonaws.us-east-1.ssmmessages |  Interface |  available |  True   |
+|  com.amazonaws.us-east-1.ssm         |  Interface |  available |  True   |
+|  com.amazonaws.us-east-1.ec2messages |  Interface |  available |  True   |
+|  com.amazonaws.us-east-1.logs        |  Interface |  available |  True   |
++--------------------------------------+------------+------------+---------+
