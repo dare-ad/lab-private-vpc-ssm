@@ -7,7 +7,7 @@ A self-directed DevOps/SRE lab demonstrating FedRAMP-flavored secure operator ac
 ---
 
 ## Architecture
-AWS Account 389275956767 / us-east-1
+AWS Account <ACCOUNT_ID> / us-east-1
 ## Security posture (NIST 800-53 control families exercised)
 
 | Control | Implementation |
