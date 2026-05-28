@@ -32,3 +32,13 @@ output "instance_private_ip" {
   description = "Private IP of the lab instance (will be in 10.50.0.0/26)"
   value       = aws_instance.private.private_ip
 }
+
+output "session_log_group_name" {
+  description = "CloudWatch log group capturing SSM session activity"
+  value       = aws_cloudwatch_log_group.session_logs.name
+}
+
+output "session_logs_kms_key_arn" {
+  description = "Customer-managed KMS key encrypting session logs at rest"
+  value       = aws_kms_key.session_logs.arn
+}
